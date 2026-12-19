@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+wool_pipes_dataset/
+results/
+*.pt
+*.onnx
+*.onnx.data
+
+.env
+*.zip
+*.pth
+*.jpg
+*.jpeg
+*.pdf
+.pytest_cache/
